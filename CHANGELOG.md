@@ -9,6 +9,34 @@ From 0.3.0 on, entries are written by release-please from the titles of the
 merged pull requests (`feat` → Added, `fix` → Fixed). The open release PR holds
 the next entry; edit it there before merging if a line needs rewording.
 
+## [0.8.2](https://github.com/ForeactLabs/OpenExecutive/compare/v0.8.1...v0.8.2) (2026-12-02)
+
+
+### Added
+
+* **browser:** list a page's sign-in fields and connect by Chrome policy again ([#1102](https://github.com/ForeactLabs/OpenExecutive/issues/1102)) ([b47de38](https://github.com/ForeactLabs/OpenExecutive/commit/b47de386d51fc3d75ec7428f86e0fa33d2a47111))
+* **chat:** add focus areas that keep notes, documents and people for their chats ([#1098](https://github.com/ForeactLabs/OpenExecutive/issues/1098)) ([abaa3e7](https://github.com/ForeactLabs/OpenExecutive/commit/abaa3e7056ef212e2251bdee1396d1b5263905ba))
+* **orchestrator:** let unattended runs think at a set effort ([#1101](https://github.com/ForeactLabs/OpenExecutive/issues/1101)) ([18441a2](https://github.com/ForeactLabs/OpenExecutive/commit/18441a2ba2d33316446f73d6eb3807c138b185e4))
+
+
+### Fixed
+
+* **alerts:** name held steps in plain words ([#1099](https://github.com/ForeactLabs/OpenExecutive/issues/1099)) ([6ea60d6](https://github.com/ForeactLabs/OpenExecutive/commit/6ea60d628959c551bf4418a52beee5dfe5880a0f))
+* **browser:** click the control inside a page's components ([#1110](https://github.com/ForeactLabs/OpenExecutive/issues/1110)) ([383c85a](https://github.com/ForeactLabs/OpenExecutive/commit/383c85af740a6018b4d2780d47a293499b973fab))
+* **chat:** keep the message and say so when a turn fails ([#1111](https://github.com/ForeactLabs/OpenExecutive/issues/1111)) ([0ed85df](https://github.com/ForeactLabs/OpenExecutive/commit/0ed85df274d6b9c4120c774a9142a0b99d59142e))
+* **chat:** keep the person's message when a restart cuts a reply off ([#1107](https://github.com/ForeactLabs/OpenExecutive/issues/1107)) ([cdadb99](https://github.com/ForeactLabs/OpenExecutive/commit/cdadb998a1ec092095af5ed9b330a18969845b64))
+* **chat:** leave out thinking signed over a dropped look or screenshot ([#1108](https://github.com/ForeactLabs/OpenExecutive/issues/1108)) ([6d3a341](https://github.com/ForeactLabs/OpenExecutive/commit/6d3a3419a61a7941856eb05d26b1c95c95a18654))
+* **chat:** reuse an earlier chat's files and keep line breaks in replies ([#1106](https://github.com/ForeactLabs/OpenExecutive/issues/1106)) ([fd868b5](https://github.com/ForeactLabs/OpenExecutive/commit/fd868b57fa8e3fdf4bcf5447aa073d4a6934d062))
+* **chat:** stop offering to move a chat into a new one ([#1109](https://github.com/ForeactLabs/OpenExecutive/issues/1109)) ([9943ed7](https://github.com/ForeactLabs/OpenExecutive/commit/9943ed751be40de2369cd28fb7f12a1a864c697c))
+* **orchestrator:** keep only the newest page look in a turn's reading ([#1095](https://github.com/ForeactLabs/OpenExecutive/issues/1095)) ([bcbd717](https://github.com/ForeactLabs/OpenExecutive/commit/bcbd7179eab35cb16f361b5f4e852d8465a4ced1))
+* **orchestrator:** say what a held follow-up is about and when ([#1103](https://github.com/ForeactLabs/OpenExecutive/issues/1103)) ([0db7e76](https://github.com/ForeactLabs/OpenExecutive/commit/0db7e7620d9004eb9363dd76f2c70fd8e3f1110e))
+* **ui:** say when a connected source is behind its sync schedule ([#1104](https://github.com/ForeactLabs/OpenExecutive/issues/1104)) ([f8e388e](https://github.com/ForeactLabs/OpenExecutive/commit/f8e388eee4fbce19bffc1f578ca01265621241b7))
+
+
+### Changed
+
+* **ui:** stop status checks on hidden tabs and share them across tabs ([#1094](https://github.com/ForeactLabs/OpenExecutive/issues/1094)) ([101176d](https://github.com/ForeactLabs/OpenExecutive/commit/101176d3c97d03e71862be4a317c2839a8746ab6))
+
 ## [0.8.1](https://github.com/ForeactLabs/OpenExecutive/compare/v0.8.0...v0.8.1) (2026-12-01)
 
 
